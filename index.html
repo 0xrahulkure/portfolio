@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Rahul Kure — Systems Administrator & Cybersecurity Professional</title>
-  <meta name="description" content="Rahul Kure — Systems Administrator, Network Engineer, and Penetration Tester based in Bhopal, India. Linux administration, hosting infrastructure, vulnerability assessment." />
-  <meta property="og:title" content="Rahul Kure | Systems Administrator & Cybersecurity Portfolio" />
-  <meta property="og:description" content="Systems Administrator & Cybersecurity Professional — Linux, Networking, Hosting Infrastructure, Vulnerability Assessment." />
+  <title>Rahul Kure | SOC Analyst</title>
+  <meta name="description" content="Rahul Kure — SOC Analyst candidate and IT Executive at Odhav Multi Industries (OMISAU), focused on security monitoring, log analysis, incident response, and vulnerability assessment." />
+  <meta property="og:title" content="Rahul Kure | SOC Analyst" />
+  <meta property="og:description" content="IT Executive at Odhav Multi Industries (OMISAU), building a focused career in Security Operations, threat detection, log analysis, and incident response." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -959,13 +959,96 @@
       .hero-btns { flex-direction: column; }
       .btn-primary, .btn-outline { justify-content: center; }
     }
+
+    /* Modern refinement */
+    :root {
+      --bg-void: #080d17;
+      --bg-surface: #0d1625;
+      --bg-card: rgba(18, 30, 49, .78);
+      --teal: #48e0cf;
+      --teal-dim: rgba(72,224,207,.10);
+      --border: rgba(72,224,207,.22);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+    body {
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(37,99,235,.10), transparent 32%),
+        radial-gradient(ellipse at 88% 38%, rgba(20,184,166,.07), transparent 28%),
+        var(--bg-void);
+    }
+    nav { background: rgba(8,13,23,.78); border-bottom-color: rgba(148,163,184,.12); }
+    .nav-logo { font-family: var(--font-sans); font-weight: 700; letter-spacing: -.03em; }
+    .nav-logo span { color: var(--teal); }
+    .nav-cta { border-radius: 999px; padding: 9px 18px; }
+    .hero-name { letter-spacing: -.055em; }
+    .hero-desc { font-size: 1.08rem; }
+    .btn-primary, .btn-outline, .form-submit { border-radius: 999px; }
+    .btn-primary { box-shadow: 0 8px 28px rgba(72,224,207,.16); }
+    .section-title { letter-spacing: -.04em; }
+    .stat-card, .terminal-card, .exp-content, .skill-cat, .cert-card, .project-card {
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(21,35,56,.88), rgba(12,21,35,.88));
+      border-color: rgba(148,163,184,.13);
+    }
+    .stat-card:hover, .skill-cat:hover, .cert-card:hover, .project-card:hover, .exp-content:hover {
+      border-color: rgba(72,224,207,.38);
+      box-shadow: 0 18px 48px rgba(0,0,0,.24);
+    }
+    .exp-content { padding: 28px 30px; }
+    .exp-company { color: var(--teal); }
+    .skill-tag, .tech-pill { border-radius: 999px; padding: 6px 12px; }
+    .project-card { min-height: 100%; }
+    .project-arrow { border-radius: 50%; }
+    .contact-form {
+      padding: 30px;
+      border: 1px solid rgba(148,163,184,.13);
+      border-radius: 20px;
+      background: linear-gradient(145deg, rgba(21,35,56,.75), rgba(12,21,35,.75));
+    }
+    .form-input, .form-textarea { border-radius: 10px; }
+    .form-submit { padding: 14px 26px; }
+    .company-mark {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin: 0 0 16px; padding: 8px 13px 8px 9px;
+      border: 1px solid rgba(72,224,207,.24); border-radius: 999px;
+      background: rgba(72,224,207,.07);
+      color: #d9fff9; font-size: .78rem; font-weight: 600;
+      letter-spacing: .04em;
+    }
+    .company-mark b {
+      display: grid; place-items: center; width: 29px; height: 29px;
+      border-radius: 50%; background: var(--teal); color: #07131a;
+      font-size: .72rem; letter-spacing: -.03em;
+    }
+    .exp-company-line {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    }
+    .exp-company-note {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: #9fb2c8; font-size: .72rem; margin: 0 0 8px;
+    }
+    .exp-company-note::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%;
+      background: #4ade80; box-shadow: 0 0 9px rgba(74,222,128,.7);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+    @media (max-width: 768px) {
+      .contact-form { padding: 20px; }
+      .exp-content { padding: 22px 20px; }
+      .hero-status { position: static; margin: 0 0 28px; }
+    }
+
   </style>
 </head>
 <body>
 
 <nav id="navbar">
   <div class="nav-inner">
-    <div class="nav-logo"><span>~/</span>rahul_kure</div>
+    <div class="nav-logo"><span>RK</span> / Rahul Kure</div>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -997,24 +1080,24 @@
   <div class="container">
     <div class="hero-status">
       <div class="status-dot"></div>
-      Available for Opportunities
+      IT Executive · OMISAU
     </div>
 
-    <div class="hero-eyebrow">Systems Administration &amp; Cybersecurity</div>
+    <div class="hero-eyebrow">Security Operations &amp; Threat Detection</div>
 
     <h1 class="hero-name">Hi, I'm <span class="accent">Rahul Kure</span></h1>
 
     <div class="hero-role">
-      <span class="tag">Linux Systems Administrator</span>
-      <span class="tag">Network Engineer</span>
-      <span class="tag">Penetration Tester</span>
-      <span class="tag">Vulnerability Assessment</span>
+      <span class="tag">SOC Analyst</span>
+      <span class="tag">Security Monitoring</span>
+      <span class="tag">Log Analysis</span>
+      <span class="tag">Incident Response</span>
     </div>
 
     <p class="hero-desc">
-      Systems Administrator with 3 years of hands-on experience managing production Linux and Windows Server
-      environments, enterprise networks, and web hosting infrastructure — with a security-aware edge from
-      vulnerability assessment work and CEH v13 training.
+      IT professional currently working as an IT Executive at Odhav Multi Industries (OMISAU), with a background
+      in IT operations, Linux and Windows environments, networking, and vulnerability assessment. Focused on
+      building a career in Security Operations through security monitoring, log analysis, threat detection, and incident response.
     </p>
 
     <div class="hero-btns">
@@ -1054,13 +1137,13 @@
         <div class="section-label">About Me</div>
         <h2 class="section-title">Securing systems,<br>one layer at a time.</h2>
         <p>
-          I'm a <strong>Systems Administrator with 3 years of hands-on experience</strong> managing production Linux and Windows Server environments, enterprise networks, and web hosting infrastructure — across CentOS, RHEL, Rocky Linux, AlmaLinux, and Ubuntu, with practical administration of WHM/cPanel, SolusVM, VPS environments, DNS and mail servers, firewalls, and network services.
+          I'm an <strong>IT professional currently working as an IT Executive at Odhav Multi Industries (OMISAU)</strong>. My experience spans enterprise IT operations, Windows and Linux environments, network administration, endpoint support, and web hosting infrastructure — with practical exposure to server administration, DNS, mail services, firewalls, and network troubleshooting.
         </p>
         <p>
-          I automate and monitor with <strong>Ansible, Python, Git, cron scheduling, and Zabbix</strong>, and administer Active Directory, NFS, and VLAN environments. I also bring hands-on exposure to <strong>vulnerability assessment and security tooling</strong> — Nmap, Wireshark, and Burp Suite — translating findings into concrete remediation and hardening fixes.
+          I work with <strong>Windows Server, Active Directory, Linux, networking, CCTV/NVR systems, and IT support workflows</strong>, while continuing to build practical skills in Ansible, Python, Git, and infrastructure monitoring. I also have exposure to <strong>vulnerability assessment and security tools</strong> such as Nmap, Wireshark, and Burp Suite.
         </p>
         <p>
-          My goal is to bridge strong infrastructure operations knowledge with deep security expertise — to become the kind of professional who doesn't just keep systems running, but understands everything behind them.
+          My career focus is Security Operations: identifying suspicious activity, understanding security events, supporting incident response, and helping organizations improve their security posture.
         </p>
         <div class="about-stats">
           <div class="stat-card">
@@ -1096,15 +1179,16 @@
             <div>&nbsp;</div>
             <div><span style="color:var(--text-muted)">{</span></div>
             <div>&nbsp; <span class="t-key">"name"</span>: <span class="t-string">"Rahul Kure"</span>,</div>
-            <div>&nbsp; <span class="t-key">"title"</span>: <span class="t-string">"Systems Administrator"</span>,</div>
+            <div>&nbsp; <span class="t-key">"title"</span>: <span class="t-string">"SOC Analyst"</span>,</div>
             <div>&nbsp; <span class="t-key">"location"</span>: <span class="t-string">"Bhopal, India"</span>,</div>
             <div>&nbsp; <span class="t-key">"focus"</span>: [</div>
-            <div>&nbsp; &nbsp; <span class="t-string">"Linux Administration"</span>,</div>
-            <div>&nbsp; &nbsp; <span class="t-string">"Networking"</span>,</div>
-            <div>&nbsp; &nbsp; <span class="t-string">"Automation"</span>,&nbsp;<span class="t-string">"VAPT"</span></div>
+            <div>&nbsp; &nbsp; <span class="t-string">"Security Monitoring"</span>,</div>
+            <div>&nbsp; &nbsp; <span class="t-string">"SIEM &amp; Log Analysis"</span>,</div>
+            <div>&nbsp; &nbsp; <span class="t-string">"Incident Detection &amp; Response"</span>,</div>
+            <div>&nbsp; &nbsp; <span class="t-string">"Vulnerability Assessment"</span></div>
             <div>&nbsp; ],</div>
-            <div>&nbsp; <span class="t-key">"experience"</span>: <span class="t-val">"3 years"</span>,</div>
-            <div>&nbsp; <span class="t-key">"status"</span>: <span class="t-string">"open_to_work"</span>,</div>
+            <div>&nbsp; <span class="t-key">"experience"</span>: <span class="t-val">"3.6 years"</span>,</div>
+            <div>&nbsp; <span class="t-key">"status"</span>: <span class="t-string">"currently_employed"</span>,</div>
             <div>&nbsp; <span class="t-key">"email"</span>: <span class="t-string">"rahulkure5@gmail.com"</span></div>
             <div><span style="color:var(--text-muted)">}</span></div>
             <div>&nbsp;</div>
@@ -1120,16 +1204,36 @@
   <div class="container">
     <div class="section-label reveal">Experience</div>
     <h2 class="section-title reveal">Career Timeline</h2>
-    <p class="section-sub reveal">Three years across Linux/Windows infrastructure, network operations, hosting, and hands-on security assessment.</p>
+    <p class="section-sub reveal">Experience across enterprise IT support, Linux/Windows infrastructure, network operations, hosting, and security assessment.</p>
 
     <div class="exp-list">
 
       <div class="exp-item reveal">
-        <div class="exp-date">Sep 2025 –<br>Present</div>
+        <div class="exp-date">Current</div>
+        <div class="exp-dot current"></div>
+        <div class="exp-content">
+          <div class="company-mark"><b>OM</b> OD​​HAV MULTI INDUSTRIES <span style="color:#8da2b8;">· OMISAU</span></div>
+          <div class="exp-company-line">
+            <div class="exp-company">Odhav Multi Industries (OMISAU)</div>
+            <span class="exp-badge">Current</span>
+          </div>
+          <div class="exp-role">IT Executive</div>
+          <div class="exp-company-note">Present position</div>
+          <ul class="exp-bullets">
+            <li>Support day-to-day IT operations and help maintain reliable technology services across the organization.</li>
+            <li>Assist with user systems, hardware, software, connectivity, and troubleshooting of IT-related issues.</li>
+            <li>Support network and infrastructure operations, including coordination and maintenance of business IT resources.</li>
+            <li>Maintain and organize IT asset, system, attendance, and CCTV/NVR information and related operational records.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Sep 2025 –<br>Previous role</div>
         <div class="exp-dot current"></div>
         <div class="exp-content">
           <div class="exp-company">Ruchi Security Printers Pvt. Ltd. · Bhopal, MP</div>
-          <div class="exp-role">Network Engineer <span class="exp-badge">Current</span></div>
+          <div class="exp-role">Network Engineer</div>
           <ul class="exp-bullets">
             <li>Manage and maintain IT infrastructure end-to-end, supporting stable network connectivity and reliable Linux and Windows server operations.</li>
             <li>Configure and troubleshoot LAN/WAN networks, resolving connectivity issues and supporting reliable communication between systems.</li>
@@ -1365,7 +1469,7 @@
         </div>
         <div class="project-body">
           <h3 class="project-title">BlinkHost — Web Hosting Brand</h3>
-          <p class="project-desc">Built and run a web hosting brand under BlinkCloud Solutions, offering hosting, VPS, domains, and SSL for the Indian market — from infrastructure setup to client billing and support workflows.</p>
+          <p class="project-desc">Building and managing BlinkHost, a web hosting brand, with hands-on work across hosting infrastructure, VPS, domains, SSL, WHMCS billing, and customer support workflows.</p>
           <div class="project-tech">
             <span class="tech-pill">WHMCS</span>
             <span class="tech-pill">cPanel / WHM</span>
@@ -1503,7 +1607,7 @@
     <div class="contact-grid">
       <div class="contact-info reveal">
         <h3>Open to opportunities</h3>
-        <p>I'm actively looking for roles in Systems Administration, Network Engineering, Linux Administration, and Cybersecurity / VAPT. If you're hiring or want to collaborate, reach out directly.</p>
+        <p>I'm focused on SOC Analyst opportunities where I can contribute to security monitoring, log analysis, alert triage, threat detection, and incident response. If you're hiring or want to collaborate, reach out directly.</p>
 
         <div class="contact-items">
           <div class="contact-item">
@@ -1587,7 +1691,7 @@
 <footer>
   <div class="container">
     <div class="footer-inner">
-      <div class="footer-logo">~/rahul_kure</div>
+      <div class="footer-logo">Rahul Kure <span style="color:#7d8fa8;">· IT Executive</span></div>
       <div class="footer-copy">© 2026 Rahul Kure. Built with purpose.</div>
       <div class="footer-links">
         <a href="#hero">Top</a>
